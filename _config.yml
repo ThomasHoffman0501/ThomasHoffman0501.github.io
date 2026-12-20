@@ -31,9 +31,9 @@ resume-url: /assets/resume/Thomas_Hoffman_Resume_12DEC26.pdf # or /assets/resume
 # Set up external links - this will show up as small icons next to your name.
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin: https://www.linkedin.com/in/thomas-hoffman1/    # https://www.linkedin.com/in/{your url slug} 
-  github: https://github.com/ThomasHoffman0501    # https://github.com/{your url slug} 
-  stackoverflow: https://stackoverflow.com/users/33389779 # https://stackoverflow.com/users/{your url slug}
+  linkedin: thomas-hoffman1 # https://www.linkedin.com/in/{your url slug} 
+  github: ThomasHoffman0501  # https://github.com/{your url slug} 
+  stackoverflow: 33389779 # https://stackoverflow.com/users/{your url slug}
   medium:            # https://medium.com/@{your url slug} 
   x-twitter:   # https://x.com/{your url slug} 
   threads:            # https://threads.net/@{your url slug} 
